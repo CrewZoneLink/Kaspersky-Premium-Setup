@@ -1,0 +1,26 @@
+{
+  "repo": "kaspersky-premium-setup",
+  "product": "Kaspersky Premium",
+  "kind": "security",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "20-tier-1-1-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "kaspersky",
+    "kaspersky-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "endpoint-security",
+    "antivirus",
+    "threat-protection"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Kaspersky Premium Windows Setup",
+  "preview_image": "banner.png",
+  "product_key": "kaspersky"
+}
